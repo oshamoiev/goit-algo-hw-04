@@ -1,0 +1,14 @@
+Data Size: 1000
+Insertion Sort: 174.182 ms
+Merge Sort: 12.132 ms
+Sorted: 0.523 ms
+
+Data Size: 10000
+Insertion Sort: 18498.414 ms
+Merge Sort: 158.928 ms
+Sorted: 8.598 ms
+
+Data Size: 20000
+Insertion Sort: 77185.231 ms
+Merge Sort: 349.427 ms
+Sorted: 17.716 ms
